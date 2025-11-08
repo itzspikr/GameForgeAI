@@ -1,0 +1,5 @@
+{
+  "name": "GameForge AI",
+  "description": "An AI-powered platform to automatically generate 2D and 3D game concepts. Describe your game idea, and the AI will bring it to life with detailed concepts, asset lists, and gameplay mechanics, ready for development.",
+  "requestFramePermissions": []
+}
